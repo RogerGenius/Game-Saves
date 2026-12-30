@@ -18,6 +18,19 @@ Steam ID：指自己的Steam好友代码。
 - 怠惰的怪兽公主不想工作：Steam安装目录\steamapps\common\KaijuPrincess\KaijuPrincess_Data
 - 恋爱绮谭 不存在的回忆：C:\Users\用户名\AppData\LocalLow\Never Knowns Best\MysteryLover2.5\Utage\SaveMysteryLover
 - 暴食的怪兽公主：惑星美食之旅：Steam安装目录\steamapps\common\Kaiju Princess 2\Kaiju Princess 2_Data\SaveData
+- 沙耶之歌：C:\Users\用户名\AppData\Roaming\Nitroplus
+  - saya_ch_steam：放置在 C:\Users\用户名\AppData\Roaming\Nitroplus 下
+  - 由于云存档读取的是 `saya_ch`，游戏读取的是 `saya_ch_steam`，为了云存档正常，需以管理员身份运行 `cmd` 并执行以下命令：
+    ```cmd
+    mklink /D "C:\Users\用户名\AppData\Roaming\Nitroplus\saya_ch" "C:\Users\用户名\AppData\Roaming\Nitroplus\saya_ch_steam"
+    ```
+  - 注意：该游戏有 2 种存档存储路径：
+    - 未打补丁时：
+      - 云存档交互目录：C:\Users\用户名\AppData\Roaming\Nitroplus\saya_ch\1.00S
+      - 游戏读取存档目录：C:\Users\用户名\AppData\Roaming\Nitroplus\saya_ch_steam\1.00S
+    - 打补丁时：
+      - 云存档交互目录：C:\Users\用户名\AppData\Roaming\Nitroplus\saya_ch\1.00
+      - 游戏读取存档目录：C:\Users\用户名\AppData\Roaming\Nitroplus\saya_ch_steam\1.00
 - 消逝的光芒2: 重装上阵版：Steam安装目录\userdata\Steam ID\534380\remote\out
 - 生化危机2 重制版：Steam安装目录\userdata\Steam ID\883710\remote\win64_save
 - 饿殍：明末千里行：C:\Users\用户名\AppData\LocalLow\ZeroCreation\The Hungry Lamb\Utage\SaveStarveling
